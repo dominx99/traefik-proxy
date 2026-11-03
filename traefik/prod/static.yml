@@ -39,7 +39,7 @@ certificatesResolvers:
           - "8.8.8.8:53"
   botaneo_http:
     acme:
-      email: "support@botaneo.eu"
+      email: "dominx992@gmail.com"
       storage: "/acme/botaneo-http.json"
       httpChallenge:
         entryPoint: web
